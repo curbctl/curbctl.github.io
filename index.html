@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>curbctl: accessibility hints for open source projects</title>
+<meta name="description" content="curbctl gives friendly accessibility hints for open source projects. Coming soon.">
+<meta name="theme-color" content="#0F1528">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="curbctl">
+<meta property="og:description" content="Accessibility hints for open source projects. Coming soon.">
+<meta property="og:url" content="https://curbctl.com/">
+<meta property="og:image" content="https://curbctl.com/share.png">
+<meta property="og:image:alt" content="The curbctl logo with Cuttle, its cuttlefish mascot.">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root { color-scheme: dark; --bg: #0F1528; --text: #FFFFFF; --soft: #CBD2E0; --accent: #8089F3; --line: #2B3350; }
+  * { box-sizing: border-box; }
+  html { font-size: 112.5%; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+    background: var(--bg); color: var(--text); line-height: 1.6;
+    font-family: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 2.25rem 1.5rem 1.75rem; }
+  .cuttle { width: 7.5rem; height: auto; display: block; margin: 0 0 1rem -1.15rem; }
+  h1 { margin: 0; line-height: 0; }
+  h1 img { width: min(26rem, 82vw); height: auto; display: block; }
+  .what { margin: 1.25rem 0 0; font-size: 1.25rem; max-width: 26em; }
+  .soon {
+    margin: 2rem 0 0; padding: 0.45rem 1.1rem; border: 2px solid var(--accent); border-radius: 999px;
+    font-weight: 700; letter-spacing: 0.02em;
+  }
+  .more { margin: 2rem 0 0; max-width: 30em; color: var(--soft); }
+  a { color: var(--accent); text-underline-offset: 0.2em; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 4px; }
+  footer { padding: 1.5rem; text-align: center; color: var(--soft); font-size: 0.9rem; border-top: 1px solid var(--line); }
+  footer p { margin: 0; }
+</style>
+</head>
+<body>
+<main>
+  <img class="cuttle" src="cuttle.png" width="421" height="640" alt="Cuttle, the curbctl mascot: a small periwinkle cuttlefish with a yellow fin.">
+  <h1>
+    <img src="logo-dark.svg" width="1855" height="675" alt="curbctl">
+  </h1>
+  <p class="what">Accessibility hints for open source projects.</p>
+  <p class="soon">Coming soon</p>
+  <p class="more">curbctl reads a project the way a newcomer would, and suggests small fixes. It gives hints. It never scores a project.</p>
+  <p class="more"><a href="https://github.com/curbctl">Follow curbctl on GitHub</a></p>
+</main>
+<footer>
+  <p>curbctl will be open source.</p>
+</footer>
+</body>
+</html>
