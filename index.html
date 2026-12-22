@@ -28,7 +28,9 @@
   .cuttle { width: 7.5rem; height: auto; display: block; margin: 0 0 1rem -1.15rem; }
   h1 { margin: 0; line-height: 0; }
   h1 img { width: min(26rem, 82vw); height: auto; display: block; }
-  .what { margin: 1.25rem 0 0; font-size: clamp(0.7rem, 3.8vw, 1.25rem); white-space: nowrap; }
+  .what { margin: 1.25rem 0 0; font-size: 1.25rem; line-height: 1.4; }
+  .what span { white-space: nowrap; }
+  @media (max-width: 34rem) { .what span { display: block; } }
   .soon {
     margin: 2rem 0 0; padding: 0.45rem 1.1rem; border: 2px solid var(--accent); border-radius: 999px;
     font-weight: 700; letter-spacing: 0.02em;
@@ -46,7 +48,7 @@
   <h1>
     <img src="logo-dark.svg" width="1855" height="675" alt="curbctl">
   </h1>
-  <p class="what">Neuroinclusive defaults for open source projects.</p>
+  <p class="what"><span>Neuroinclusive defaults</span> <span>for open source projects</span></p>
   <p class="soon">Coming soon</p>
   <p class="more"><a href="https://github.com/curbctl">Follow curbctl on GitHub</a></p>
 </main>
